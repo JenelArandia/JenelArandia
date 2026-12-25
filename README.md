@@ -50,13 +50,15 @@ Junior Web Developer in **Bulacan, Philippines** building, testing, and hardenin
 
 <br />
 
-### Activity
-
 ### GitHub Activity
 
 <p align="center">
-  <img height="185" src="https://streak-stats.demolab.com?user=JenelArandia&background=0b0c0e&border=2a2d35&stroke=2a2d35&ring=d4af37&fire=d4af37&currStreakNum=f4f1ea&sideNums=f4f1ea&currStreakLabel=d4af37&sideLabels=a8a6a1&dates=8a8882&border_radius=8" alt="GitHub Streak" />
-  <img height="185" src="https://github-stats-extended.vercel.app/api/top-langs/?username=JenelArandia&langs_count=3&bg_color=0b0c0e&border_color=2a2d35&title_color=d4af37&text_color=f4f1ea&border_radius=8" alt="Most Used Languages" />
+  <img width="771" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JenelArandia&theme=github_dark" alt="GitHub Profile Summary" />
+</p>
+
+<p align="center">
+  <img height="180" src="https://streak-stats.demolab.com?user=JenelArandia&background=0d1117&border=2e343b&stroke=2e343b&ring=d4af37&fire=d4af37&currStreakNum=f4f1ea&sideNums=f4f1ea&currStreakLabel=d4af37&sideLabels=8b949e&dates=8b949e&border_radius=5" alt="GitHub Streak" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=JenelArandia&theme=github_dark&utcOffset=8" alt="Commits per Hour (UTC+8)" />
 </p>
 <br /><br />
 
