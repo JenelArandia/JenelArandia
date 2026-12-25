@@ -45,50 +45,42 @@ Junior Web Developer in **Bulacan, Philippines** building, testing, and hardenin
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://checkapp.now/">CheckApp</a></strong>
-      &nbsp;<img height="18" src="https://img.shields.io/badge/HealthTech-ffb000?style=flat-square" alt="HealthTech" align="top" />
-      <br /><br />
-      <sub>Telemedicine dashboards, live appointment queue, QR passes &amp; medical records.</sub>
-      <br /><br />
-      <img height="20" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-      <img height="20" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-      <img height="20" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-      <img height="20" src="https://img.shields.io/badge/QR%20%26%20Charts-121418?style=flat-square" alt="QR and Charts" />
+
+**[CheckApp](https://checkapp.now/)** &nbsp;&middot;&nbsp; $\color{#ffb000}{\textsf{HealthTech}}$
+
+<sub>Telemedicine dashboards, live appointment queue, QR passes &amp; medical records.</sub>
+
+<img height="20" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" /> <img height="20" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /> <img height="20" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img height="20" src="https://img.shields.io/badge/QR%20%26%20Charts-121418?style=flat-square" alt="QR and Charts" />
+
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://timeman.works/index.php">Time M.A.N.</a></strong>
-      &nbsp;<img height="18" src="https://img.shields.io/badge/Productivity-ffb000?style=flat-square" alt="Productivity" align="top" />
-      <br /><br />
-      <sub>Remote team time tracking, scheduling, messaging &amp; Three.js 3D virtual office.</sub>
-      <br /><br />
-      <img height="20" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-      <img height="20" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-      <img height="20" src="https://img.shields.io/badge/Three.js-121418?style=flat-square&logo=threedotjs&logoColor=ffb000" alt="Three.js" />
-      <img height="20" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+
+**[Time M.A.N.](https://timeman.works/index.php)** &nbsp;&middot;&nbsp; $\color{#ffb000}{\textsf{Productivity}}$
+
+<sub>Remote team time tracking, scheduling, messaging &amp; Three.js 3D virtual office.</sub>
+
+<img height="20" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" /> <img height="20" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /> <img height="20" src="https://img.shields.io/badge/Three.js-121418?style=flat-square&logo=threedotjs&logoColor=ffb000" alt="Three.js" /> <img height="20" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://megamanpower.app/">Mega Manpower Portal</a></strong>
-      &nbsp;<img height="18" src="https://img.shields.io/badge/Recruitment-ffb000?style=flat-square" alt="Recruitment" align="top" />
-      <br /><br />
-      <sub>Multi-role recruitment gateway, bilingual intake wizard &amp; PDF export pipelines.</sub>
-      <br /><br />
-      <img height="20" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-      <img height="20" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-      <img height="20" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-      <img height="20" src="https://img.shields.io/badge/PDF%20Export-121418?style=flat-square" alt="PDF Export" />
+
+**[Mega Manpower Portal](https://megamanpower.app/)** &nbsp;&middot;&nbsp; $\color{#ffb000}{\textsf{Recruitment}}$
+
+<sub>Multi-role recruitment gateway, bilingual intake wizard &amp; PDF export pipelines.</sub>
+
+<img height="20" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" /> <img height="20" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /> <img height="20" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img height="20" src="https://img.shields.io/badge/PDF%20Export-121418?style=flat-square" alt="PDF Export" />
+
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://jenelarandia.github.io/">E-SERBISYO</a></strong>
-      &nbsp;<img height="18" src="https://img.shields.io/badge/Capstone-ffb000?style=flat-square" alt="Capstone" align="top" />
-      <br /><br />
-      <sub>Hardware catalog, repair services &amp; AI PC build recommendation assistant.</sub>
-      <br /><br />
-      <img height="20" src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
-      <img height="20" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-      <img height="20" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-      <img height="20" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+
+**[E-SERBISYO](https://jenelarandia.github.io/)** &nbsp;&middot;&nbsp; $\color{#ffb000}{\textsf{Capstone}}$
+
+<sub>Hardware catalog, repair services &amp; AI PC build recommendation assistant.</sub>
+
+<img height="20" src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" /> <img height="20" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" /> <img height="20" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /> <img height="20" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+
     </td>
   </tr>
 </table>
