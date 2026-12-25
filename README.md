@@ -52,8 +52,12 @@ Junior Web Developer in **Bulacan, Philippines** building, testing, and hardenin
 
 ### Activity
 
-<img height="168" src="https://streak-stats.demolab.com?user=JenelArandia&background=0b0c0e&border=2a2d35&stroke=2a2d35&ring=d4af37&fire=d4af37&currStreakNum=f4f1ea&sideNums=f4f1ea&currStreakLabel=d4af37&sideLabels=a8a6a1&dates=8a8882&border_radius=8" alt="GitHub Streak" />
+### GitHub Activity
 
+<p align="center">
+  <img height="185" src="https://streak-stats.demolab.com?user=JenelArandia&background=0b0c0e&border=2a2d35&stroke=2a2d35&ring=d4af37&fire=d4af37&currStreakNum=f4f1ea&sideNums=f4f1ea&currStreakLabel=d4af37&sideLabels=a8a6a1&dates=8a8882&border_radius=8" alt="GitHub Streak" />
+  <img height="185" src="https://github-stats-extended.vercel.app/api/top-langs/?username=JenelArandia&langs_count=3&bg_color=0b0c0e&border_color=2a2d35&title_color=d4af37&text_color=f4f1ea&border_radius=8" alt="Most Used Languages" />
+</p>
 <br /><br />
 
 <sub>Company repos are private; previews on <a href="https://jenelarandia.github.io/">jenelarandia.github.io</a> &middot; Earlier academic archive: <a href="https://github.com/jenel-arandia">github.com/jenel-arandia</a></sub>
