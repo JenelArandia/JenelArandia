@@ -53,13 +53,15 @@ Junior Web Developer in **Bulacan, Philippines** building, testing, and hardenin
 ### GitHub Activity
 
 <p align="center">
-  <img width="771" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JenelArandia&theme=github_dark" alt="GitHub Profile Summary" />
+  <img height="180" src="https://streak-stats.demolab.com?user=JenelArandia&background=1f2430&border=2e3440&stroke=2e3440&ring=f4cd7c&fire=f4cd7c&currStreakNum=f4f1ea&sideNums=f4f1ea&currStreakLabel=f4cd7c&sideLabels=c7c8c2&dates=8b949e&border_radius=5" alt="GitHub Streak" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=JenelArandia&theme=ayu_mirage&utcOffset=8" alt="Commits per Hour (UTC+8)" />
 </p>
 
 <p align="center">
-  <img height="180" src="https://streak-stats.demolab.com?user=JenelArandia&background=0d1117&border=2e343b&stroke=2e343b&ring=d4af37&fire=d4af37&currStreakNum=f4f1ea&sideNums=f4f1ea&currStreakLabel=d4af37&sideLabels=8b949e&dates=8b949e&border_radius=5" alt="GitHub Streak" />
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=JenelArandia&theme=github_dark&utcOffset=8" alt="Commits per Hour (UTC+8)" />
+  <img height="147" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=JenelArandia&theme=ayu_mirage" alt="Top Languages by Commit" />
+  <img height="147" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JenelArandia&theme=ayu_mirage" alt="GitHub Profile Summary" />
 </p>
+
 <br /><br />
 
 <sub>Company repos are private; previews on <a href="https://jenelarandia.github.io/">jenelarandia.github.io</a> &middot; Earlier academic archive: <a href="https://github.com/jenel-arandia">github.com/jenel-arandia</a></sub>
