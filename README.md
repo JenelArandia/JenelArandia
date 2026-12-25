@@ -24,17 +24,18 @@ Junior Web Developer in **Bulacan, Philippines** building, testing, and hardenin
 
 ### Tech Stack
 
-![PHP](https://img.shields.io/badge/PHP-121418?style=flat-square&logo=php&logoColor=777BB4)
-![Laravel](https://img.shields.io/badge/Laravel-121418?style=flat-square&logo=laravel&logoColor=FF2D20)
-![MySQL](https://img.shields.io/badge/MySQL-121418?style=flat-square&logo=mysql&logoColor=4479A1)
-![JavaScript](https://img.shields.io/badge/JavaScript-121418?style=flat-square&logo=javascript&logoColor=F7DF1E)
 ![HTML5](https://img.shields.io/badge/HTML5-121418?style=flat-square&logo=html5&logoColor=E34F26)
 ![CSS3](https://img.shields.io/badge/CSS3-121418?style=flat-square&logo=css3&logoColor=38BDF8)
+![JavaScript](https://img.shields.io/badge/JavaScript-121418?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![PHP](https://img.shields.io/badge/PHP-121418?style=flat-square&logo=php&logoColor=777BB4)
+![Laravel](https://img.shields.io/badge/Laravel-121418?style=flat-square&logo=laravel&logoColor=FF2D20)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-121418?style=flat-square&logo=bootstrap&logoColor=9B72F2)
 ![Three.js](https://img.shields.io/badge/Three.js-121418?style=flat-square&logo=threedotjs&logoColor=d4af37)
+![MySQL](https://img.shields.io/badge/MySQL-121418?style=flat-square&logo=mysql&logoColor=4479A1)
 ![Apache](https://img.shields.io/badge/Apache-121418?style=flat-square&logo=apache&logoColor=E85D63)
 ![OWASP](https://img.shields.io/badge/OWASP%20Top%2010-121418?style=flat-square&logo=owasp&logoColor=d4af37)
 ![Git](https://img.shields.io/badge/Git-121418?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-121418?style=flat-square&logo=github&logoColor=white)
 ![Composer](https://img.shields.io/badge/Composer-121418?style=flat-square&logo=composer&logoColor=C89B6E)
 
 <br />
@@ -45,37 +46,49 @@ Junior Web Developer in **Bulacan, Philippines** building, testing, and hardenin
   <tr>
     <td width="50%" valign="top">
       <strong><a href="https://checkapp.now/">CheckApp</a></strong>
-      &nbsp;<img src="https://img.shields.io/badge/HealthTech-121418?style=flat-square" alt="HealthTech" align="top" />
+      &nbsp;<img height="18" src="https://img.shields.io/badge/HealthTech-ffb000?style=flat-square" alt="HealthTech" align="top" />
       <br /><br />
       <sub>Telemedicine dashboards, live appointment queue, QR passes &amp; medical records.</sub>
       <br /><br />
-      <code>PHP</code> <code>MySQL</code> <code>JavaScript</code> <code>QR &amp; Charts</code>
+      <img height="20" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+      <img height="20" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+      <img height="20" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      <img height="20" src="https://img.shields.io/badge/QR%20%26%20Charts-121418?style=flat-square" alt="QR and Charts" />
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://timeman.works/index.php">Time M.A.N.</a></strong>
-      &nbsp;<img src="https://img.shields.io/badge/Productivity-121418?style=flat-square" alt="Productivity" align="top" />
+      &nbsp;<img height="18" src="https://img.shields.io/badge/Productivity-ffb000?style=flat-square" alt="Productivity" align="top" />
       <br /><br />
       <sub>Remote team time tracking, scheduling, messaging &amp; Three.js 3D virtual office.</sub>
       <br /><br />
-      <code>PHP</code> <code>MySQL</code> <code>Three.js</code> <code>JavaScript</code>
+      <img height="20" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+      <img height="20" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+      <img height="20" src="https://img.shields.io/badge/Three.js-121418?style=flat-square&logo=threedotjs&logoColor=ffb000" alt="Three.js" />
+      <img height="20" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <strong><a href="https://megamanpower.app/">Mega Manpower Portal</a></strong>
-      &nbsp;<img src="https://img.shields.io/badge/Recruitment-121418?style=flat-square" alt="Recruitment" align="top" />
+      &nbsp;<img height="18" src="https://img.shields.io/badge/Recruitment-ffb000?style=flat-square" alt="Recruitment" align="top" />
       <br /><br />
       <sub>Multi-role recruitment gateway, bilingual intake wizard &amp; PDF export pipelines.</sub>
       <br /><br />
-      <code>PHP</code> <code>MySQL</code> <code>JavaScript</code> <code>PDF Export</code>
+      <img height="20" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+      <img height="20" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+      <img height="20" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      <img height="20" src="https://img.shields.io/badge/PDF%20Export-121418?style=flat-square" alt="PDF Export" />
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://jenelarandia.github.io/">E-SERBISYO</a></strong>
-      &nbsp;<img src="https://img.shields.io/badge/Capstone-121418?style=flat-square" alt="Capstone" align="top" />
+      &nbsp;<img height="18" src="https://img.shields.io/badge/Capstone-ffb000?style=flat-square" alt="Capstone" align="top" />
       <br /><br />
       <sub>Hardware catalog, repair services &amp; AI PC build recommendation assistant.</sub>
       <br /><br />
-      <code>Laravel</code> <code>PHP</code> <code>MySQL</code> <code>JavaScript</code>
+      <img height="20" src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+      <img height="20" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+      <img height="20" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+      <img height="20" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
     </td>
   </tr>
 </table>
