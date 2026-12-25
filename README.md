@@ -43,8 +43,8 @@ Junior Web Developer in **Bulacan, Philippines** building, testing, and hardenin
 ### Featured Projects
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
 **[CheckApp](https://checkapp.now/)** &nbsp;&middot;&nbsp; $\color{#ffb000}{\textsf{HealthTech}}$
 
@@ -52,8 +52,8 @@ Junior Web Developer in **Bulacan, Philippines** building, testing, and hardenin
 
 <img height="20" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" /> <img height="20" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /> <img height="20" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img height="20" src="https://img.shields.io/badge/QR%20%26%20Charts-121418?style=flat-square" alt="QR and Charts" />
 
-    </td>
-    <td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 **[Time M.A.N.](https://timeman.works/index.php)** &nbsp;&middot;&nbsp; $\color{#ffb000}{\textsf{Productivity}}$
 
@@ -61,10 +61,10 @@ Junior Web Developer in **Bulacan, Philippines** building, testing, and hardenin
 
 <img height="20" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" /> <img height="20" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /> <img height="20" src="https://img.shields.io/badge/Three.js-121418?style=flat-square&logo=threedotjs&logoColor=ffb000" alt="Three.js" /> <img height="20" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
 
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 **[Mega Manpower Portal](https://megamanpower.app/)** &nbsp;&middot;&nbsp; $\color{#ffb000}{\textsf{Recruitment}}$
 
@@ -72,8 +72,8 @@ Junior Web Developer in **Bulacan, Philippines** building, testing, and hardenin
 
 <img height="20" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" /> <img height="20" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /> <img height="20" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img height="20" src="https://img.shields.io/badge/PDF%20Export-121418?style=flat-square" alt="PDF Export" />
 
-    </td>
-    <td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 **[E-SERBISYO](https://jenelarandia.github.io/)** &nbsp;&middot;&nbsp; $\color{#ffb000}{\textsf{Capstone}}$
 
@@ -81,8 +81,8 @@ Junior Web Developer in **Bulacan, Philippines** building, testing, and hardenin
 
 <img height="20" src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" /> <img height="20" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" /> <img height="20" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /> <img height="20" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
 
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 <br />
