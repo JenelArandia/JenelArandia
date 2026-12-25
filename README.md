@@ -1,5 +1,7 @@
 <div align="center">
-banner.png
+
+<img src="./banner.png" alt="Jenel Arandia — Web Developer" width="100%" />
+
 # Jenel V. Arandia
 
 **Junior Web Developer &middot; PHP, MySQL, JavaScript & Laravel &middot; OWASP Top 10 Hardening**
