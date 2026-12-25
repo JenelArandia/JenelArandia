@@ -46,8 +46,8 @@ Junior Web Developer based in **Bulacan, Philippines**, building, testing, and h
 
 ### GitHub Stats
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=JenelArandia&show_icons=true&include_all_commits=true&bg_color=0b0c0e&border_color=2a2d35&title_color=d4af37&icon_color=d4af37&text_color=f4f1ea&ring_color=d4af37&border_radius=8" alt="Jenel Arandia's GitHub Stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JenelArandia&layout=compact&bg_color=0b0c0e&border_color=2a2d35&title_color=d4af37&text_color=f4f1ea&border_radius=8" alt="Most Used Languages" />
+<img height="175" src="https://github-stats-extended.vercel.app/api?username=JenelArandia&show_icons=true&include_all_commits=true&bg_color=0b0c0e&border_color=2a2d35&title_color=d4af37&icon_color=d4af37&text_color=f4f1ea&ring_color=d4af37&border_radius=8" alt="Jenel Arandia's GitHub Stats" />
+<img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=JenelArandia&layout=compact&bg_color=0b0c0e&border_color=2a2d35&title_color=d4af37&text_color=f4f1ea&border_radius=8" alt="Most Used Languages" />
 
 <br />
 
