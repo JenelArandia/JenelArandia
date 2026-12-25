@@ -1,5 +1,5 @@
 <div align="center">
-
+banner.png
 # Jenel V. Arandia
 
 **Junior Web Developer &middot; PHP, MySQL, JavaScript & Laravel &middot; OWASP Top 10 Hardening**
