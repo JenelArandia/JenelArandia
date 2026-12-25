@@ -1,10 +1,16 @@
 <div align="center">
 
 <a href="https://jenelarandia.github.io/">
-  <img src="./banner.png" alt="Hi, I'm Jenel Arandia — Web Developer" width="100%" />
+  <img src="./github-banner.png" alt="Hi, I'm Jenel Arandia — Web Developer" width="100%" />
 </a>
 
-<br /><br />
+<br />
+
+<a href="https://jenelarandia.github.io/">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3200&pause=1000&color=D4AF37&center=true&vCenter=true&width=640&height=34&lines=Full-Stack+Web+Developer+%C2%B7+PHP+%C2%B7+MySQL+%C2%B7+Laravel;OWASP+Top+10+Security+Hardening+%C2%B7+Manual+QA;3+Live+Production+Platforms+%C2%B7+15%2B+Web+Modules" alt="Typing SVG" />
+</a>
+
+<br />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-jenelarandia.github.io-121418?style=flat-square&logo=githubpages&logoColor=d4af37&labelColor=0b0c0e)](https://jenelarandia.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jenelarandia-121418?style=flat-square&labelColor=0b0c0e)](https://www.linkedin.com/in/jenelarandia/)
@@ -12,7 +18,7 @@
 
 <br /><br />
 
-Junior Web Developer in **Bulacan, Philippines** building, testing, and hardening production **PHP, MySQL, JavaScript, and Laravel** systems at **Imagine Tech Solutions Corporation** — focused on clean architecture, **OWASP Top 10** security, and fast interfaces across **3 live platforms** and **15+ web modules**.
+Junior Web Developer in **Bulacan, Philippines** building, testing, and hardening production **PHP, MySQL, JavaScript, and Laravel** systems at **Imagine Tech Solutions Corporation** — focused on clean architecture, **OWASP Top 10** security, and responsive interfaces.
 
 <br />
 
