@@ -39,14 +39,62 @@ Junior Web Developer in **Bulacan, Philippines** building, testing, and hardenin
 
 <br />
 
-### Production Systems
+### Featured Projects
 
-| Project | Focus | Stack | Link |
-| :--- | :--- | :--- | :--- |
-| **CheckApp** | Telemedicine, appointment queue, QR passes & medical records | PHP, MySQL, JS | [checkapp.now](https://checkapp.now/) |
-| **Time M.A.N.** | Time tracking, team chat, scheduling & Three.js 3D office | PHP, MySQL, Three.js | [timeman.works](https://timeman.works/index.php) |
-| **Mega Manpower** | Multi-role recruitment gateway, bilingual intake & PDF export | PHP, MySQL, JS | [megamanpower.app](https://megamanpower.app/) |
-| **E-SERBISYO** | Academic capstone: hardware catalog, services & AI build chat | Laravel, PHP, MySQL | [Portfolio](https://jenelarandia.github.io/) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://checkapp.now/">
+        <img src="https://jenelarandia.github.io/assets/images/projects/CheckApp.webp" alt="CheckApp preview" width="100%" />
+      </a>
+      <br /><br />
+      <strong><a href="https://checkapp.now/">CheckApp</a></strong>
+      &nbsp;<img src="https://img.shields.io/badge/HealthTech-121418?style=flat-square&color=d4af37&labelColor=121418" alt="HealthTech" align="top" />
+      <br />
+      <sub>Telemedicine dashboards, live appointment queue, QR passes &amp; medical records.</sub>
+      <br />
+      <code>PHP</code> <code>MySQL</code> <code>JavaScript</code> <code>QR &amp; Charts</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://timeman.works/index.php">
+        <img src="https://jenelarandia.github.io/assets/images/projects/Timeman.webp" alt="Time M.A.N. preview" width="100%" />
+      </a>
+      <br /><br />
+      <strong><a href="https://timeman.works/index.php">Time M.A.N.</a></strong>
+      &nbsp;<img src="https://img.shields.io/badge/Productivity-121418?style=flat-square&color=d4af37&labelColor=121418" alt="Productivity" align="top" />
+      <br />
+      <sub>Remote team time tracking, scheduling, messaging &amp; Three.js 3D virtual office.</sub>
+      <br />
+      <code>PHP</code> <code>MySQL</code> <code>Three.js</code> <code>JavaScript</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://megamanpower.app/">
+        <img src="https://jenelarandia.github.io/assets/images/projects/Migs.webp" alt="Mega Manpower Portal preview" width="100%" />
+      </a>
+      <br /><br />
+      <strong><a href="https://megamanpower.app/">Mega Manpower Portal</a></strong>
+      &nbsp;<img src="https://img.shields.io/badge/Recruitment-121418?style=flat-square&color=d4af37&labelColor=121418" alt="Recruitment" align="top" />
+      <br />
+      <sub>Multi-role recruitment gateway, bilingual intake wizard &amp; PDF export pipelines.</sub>
+      <br />
+      <code>PHP</code> <code>MySQL</code> <code>JavaScript</code> <code>PDF Export</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://jenelarandia.github.io/">
+        <img src="https://jenelarandia.github.io/assets/images/projects/ESerbisyo.webp" alt="E-SERBISYO preview" width="100%" />
+      </a>
+      <br /><br />
+      <strong><a href="https://jenelarandia.github.io/">E-SERBISYO</a></strong>
+      &nbsp;<img src="https://img.shields.io/badge/Capstone-121418?style=flat-square&color=121418&labelColor=121418" alt="Capstone" align="top" />
+      <br />
+      <sub>Hardware catalog, repair services &amp; AI PC build recommendation assistant.</sub>
+      <br />
+      <code>Laravel</code> <code>PHP</code> <code>MySQL</code> <code>JavaScript</code>
+    </td>
+  </tr>
+</table>
 
 <br />
 
