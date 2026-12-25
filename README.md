@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://jenelarandia.github.io/">
-  <img src="./github-banner.png" alt="Hi, I'm Jenel Arandia — Web Developer" width="100%" />
+  <img src="./banner.png" alt="Hi, I'm Jenel Arandia — Web Developer" width="100%" />
 </a>
 
 <br />
