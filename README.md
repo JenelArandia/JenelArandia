@@ -40,13 +40,15 @@ Junior Web Developer in **Bulacan, Philippines** building, testing, and hardenin
 
 <br />
 
-### Featured Projects
+### Company & Academic Projects
+
+<sub>Production platforms I contributed to at <strong>Imagine Tech Solutions Corporation</strong>, alongside my Laravel academic capstone.</sub>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**[CheckApp](https://checkapp.now/)** &nbsp;&middot;&nbsp; $\color{#ffb000}{\textsf{HealthTech}}$
+**[CheckApp](https://checkapp.now/)** &nbsp;&middot;&nbsp; $\color{#ffb000}{\textsf{Imagine Tech · HealthTech}}$
 
 <sub>Telemedicine dashboards, live appointment queue, QR passes &amp; medical records.</sub>
 
@@ -55,7 +57,7 @@ Junior Web Developer in **Bulacan, Philippines** building, testing, and hardenin
 </td>
 <td width="50%" valign="top">
 
-**[Time M.A.N.](https://timeman.works/index.php)** &nbsp;&middot;&nbsp; $\color{#ffb000}{\textsf{Productivity}}$
+**[Time M.A.N.](https://timeman.works/index.php)** &nbsp;&middot;&nbsp; $\color{#ffb000}{\textsf{Imagine Tech · Productivity}}$
 
 <sub>Remote team time tracking, scheduling, messaging &amp; Three.js 3D virtual office.</sub>
 
@@ -66,7 +68,7 @@ Junior Web Developer in **Bulacan, Philippines** building, testing, and hardenin
 <tr>
 <td width="50%" valign="top">
 
-**[Mega Manpower Portal](https://megamanpower.app/)** &nbsp;&middot;&nbsp; $\color{#ffb000}{\textsf{Recruitment}}$
+**[Mega Manpower Portal](https://megamanpower.app/)** &nbsp;&middot;&nbsp; $\color{#ffb000}{\textsf{Imagine Tech · Recruitment}}$
 
 <sub>Multi-role recruitment gateway, bilingual intake wizard &amp; PDF export pipelines.</sub>
 
@@ -75,7 +77,7 @@ Junior Web Developer in **Bulacan, Philippines** building, testing, and hardenin
 </td>
 <td width="50%" valign="top">
 
-**[E-SERBISYO](https://jenelarandia.github.io/)** &nbsp;&middot;&nbsp; $\color{#ffb000}{\textsf{Capstone}}$
+**[E-SERBISYO](https://jenelarandia.github.io/)** &nbsp;&middot;&nbsp; $\color{#ffb000}{\textsf{Academic Capstone}}$
 
 <sub>Hardware catalog, repair services &amp; AI PC build recommendation assistant.</sub>
 
@@ -84,7 +86,6 @@ Junior Web Developer in **Bulacan, Philippines** building, testing, and hardenin
 </td>
 </tr>
 </table>
-
 <br />
 
 ### GitHub Activity
