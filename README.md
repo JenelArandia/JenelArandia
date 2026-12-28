@@ -43,7 +43,6 @@ Junior Web Developer in **Bulacan, Philippines** building, testing, and hardenin
 ### Company & Academic Projects
 
 *Production platforms I contributed to at [$\color{#ffb000}{\textsf{Imagine Tech Solutions Corporation}}$](https://imaginetech.solutions/), alongside my Laravel academic capstone.*
-
 <table>
 <tr>
 <td width="50%" valign="top">
